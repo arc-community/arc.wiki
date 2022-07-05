@@ -1,1 +1,1 @@
-![hello](f3e62deb.svg)
+[[f3e62deb.svg]]
