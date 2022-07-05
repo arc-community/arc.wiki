@@ -1,1 +1,1 @@
-![hello](./f3e62deb.svg)
+![hello](f3e62deb.svg)
