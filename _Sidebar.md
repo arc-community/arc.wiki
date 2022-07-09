@@ -1,3 +1,3 @@
 * [[Home]]
 * [[Riddles]]
-    * [[Riddle 009d5c81]]
+    * [[Riddle\_009d5c81]]
