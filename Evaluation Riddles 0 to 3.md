@@ -1,11 +1,11 @@
 | Riddle | Link | Done | 
 | --- | --- | --- |
-| 00576224 | [[Riddle\_00576224]] | |
+| 00576224 | [[Riddle\_00576224]] | x |
 | 009d5c81 | [[Riddle\_009d5c81]] | |
 | 00dbd492 | [[Riddle\_00dbd492]] | |
 | 03560426 | [[Riddle\_03560426]] | |
 | 05a7bcf2 | [[Riddle\_05a7bcf2]] | |
-| 0607ce86 | [[Riddle\_0607ce86]] | |
+| 0607ce86 | [[Riddle\_0607ce86]] | x |
 | 0692e18c | [[Riddle\_0692e18c]] | |
 | 070dd51e | [[Riddle\_070dd51e]] | |
 | 08573cc6 | [[Riddle\_08573cc6]] | |

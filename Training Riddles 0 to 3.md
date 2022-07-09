@@ -1,13 +1,13 @@
 | Riddle | Link | Done | 
 | --- | --- | --- |
-| 007bbfb7 | [[Riddle\_007bbfb7]] | |
+| 007bbfb7 | [[Riddle\_007bbfb7]] | x |
 | 00d62c1b | [[Riddle\_00d62c1b]] | |
 | 017c7c7b | [[Riddle\_017c7c7b]] | |
 | 025d127b | [[Riddle\_025d127b]] | |
 | 045e512c | [[Riddle\_045e512c]] | |
 | 0520fde7 | [[Riddle\_0520fde7]] | |
-| 05269061 | [[Riddle\_05269061]] | |
-| 05f2a901 | [[Riddle\_05f2a901]] | |
+| 05269061 | [[Riddle\_05269061]] | x |
+| 05f2a901 | [[Riddle\_05f2a901]] | x |
 | 06df4c85 | [[Riddle\_06df4c85]] | |
 | 08ed6ac7 | [[Riddle\_08ed6ac7]] | |
 | 09629e4f | [[Riddle\_09629e4f]] | |
