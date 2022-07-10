@@ -16,13 +16,15 @@ I classify this task as "transform object's shape" but it could also be "recogni
 
 ## Concepts Used
 
-* Recognize objects
+* Recognize objects. 
+
+* Link objects that are related by some relation
 
 * Fuzzy matching of the objects -- link "objects of similar shape"
 
 * Split the object into sub-objects. Determine how to split the object by re-generating the possible sub-objects from simpler rules, such as "go right N times and then up N times"
 
-* More than one repeat of a transform in a given challenge/response pair
+* Apply the processing function to each object in the challenge panel
 
 
 ## Solution Approach
