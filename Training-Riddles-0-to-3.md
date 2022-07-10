@@ -1,7 +1,7 @@
 | Riddle | Link | Done | 
 | --- | --- | --- |
 | 007bbfb7 | [[Riddle\_Training\_007bbfb7]] | x |
-| 00d62c1b | [[Riddle\_Training\_00d62c1b]] | |
+| 00d62c1b | [[Riddle\_Training\_00d62c1b]] | x |
 | 017c7c7b | [[Riddle\_Training\_017c7c7b]] | |
 | 025d127b | [[Riddle\_Training\_025d127b]] | |
 | 045e512c | [[Riddle\_Training\_045e512c]] | |
