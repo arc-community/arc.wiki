@@ -1,5 +1,7 @@
 (adapted from [here](https://github.com/arc-community/wiki/wiki/Review-of-skills-and-concepts-for-the-DSL-to-cover))
 
+TODO(yk): this page is not done yet
+
 * Reflexes
     * All of the basic assembly functions; registers, memories; stack; tables as per `WASM` specification
         * if we are to use the `icecuber` unifying "image" type, then the mem access instructions are like the "multiple memories" concept of `WASM` -- see [multi-memory](https://github.com/WebAssembly/multi-memory/blob/main/proposals/multi-memory/Overview.md)
