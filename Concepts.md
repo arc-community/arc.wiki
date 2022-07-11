@@ -2,14 +2,32 @@
 
 TODO(yk): this page is not done yet
 
+# Core Knowledge
 [Core Knowledge](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-7687.2007.00569.x) identifies four broad categories of innate assumptions that form the foundations of human cognition, and which are largely shared by our non-human relatives:
 * Objectness and elementary physics: humans assume that their environment should be parsed into “objects” characterized by principles of cohesion (objects move as continuous, connected, bounded wholes), persistence (objects do not suddenly cease to exist and do not suddenly materialize), and contact (objects do not act at a distance and cannot interpenetrate).
 * Agentness and goal-directedness: humans assume that, while some objects in their environment are inanimate, some other objects are “agents”, possessing intentions of their own, acting so as to achieve goals (e.g. if we witness an object A following another moving object B, we may infer that A is pursuing B and that B is fleeing A), and showing efficiency in their goal-directed actions. We expect that these agents may act contingently and reciprocally.
 * Natural numbers and elementary arithmetic: humans possess innate, abstract number representations for small numbers, which can be applied to entities observed through any sensory modality. These number representations may be added or subtracted, and may be compared to each other, or sorted.
 * Elementary geometry and topology: this core knowledge system captures notions of distance, orientation, in/out relationships for objects in our environment and for ourselves. It underlies humans’ innate facility for orienting themselves with respect to their surroundings and navigating 2D and 3D environments.
 
+# ARC Challenge Priors
+* Objectness priors:
+Object cohesion: Ability to parse grids into “objects” based on continuity criteria including color continuity or spatial contiguity (figure 5), ability to parse grids into zones, partitions. Object persistence: Objects are assumed to persist despite the presence of noise (figure 6) or occlusion by other objects. In many cases (but not all) objects from the input persist on the output grid, often in a transformed form. Common geometric transformations of objects are covered in category 4, “basic geometry and topology priors”. Object influence via contact: Many tasks feature physical contact between objects (e.g. one object being translated until it is in contact with another (figure 7), or a line “growing” until it “rebounds” against another object (figure 8).
+* Goal-directedness prior:
+While ARC does not feature the concept of time, many of the input/output grids can be effectively modeled by humans as being the starting and end states of a process that involves intentionality (e.g. figure 9). As such, the goal-directedness prior may not be strictly necessary to solve ARC, but it is likely to be useful.
+* Numbers and Counting priors:
+Many ARC tasks involve counting or sorting objects (e.g. sorting by size), comparing numbers (e.g. which shape or symbol appears the most (e.g. figure 10)? The least? The same number of times? Which is the largest object? The smallest? Which objects are the same size?), or repeating a pattern for a fixed number of time. The notions of addition and subtraction are also featured (as they are part of the Core Knowledge number system as per [85]). All quantities featured in ARC are smaller than approximately 10.
+* Basic Geometry and Topology priors:
+ARC tasks feature a range of elementary geometry and topology concepts, in particular:
+  * Lines, rectangular shapes (regular shapes are more likely to appear than complex
+shapes).
+  * Symmetries (e.g. figure 11), rotations, translations.
+  * Shape upscaling or downscaling, elastic distortions.
+  * Containing / being contained / being inside or outside of a perimeter.
+  * Drawing lines, connecting points, orthogonal projections.
+  * Copying, repeating objects
 
-(below is adapted from [here](https://github.com/arc-community/wiki/wiki/Review-of-skills-and-concepts-for-the-DSL-to-cover))
+
+# adapted from [here](https://github.com/arc-community/wiki/wiki/Review-of-skills-and-concepts-for-the-DSL-to-cover)
 
 * Reflexes
     * All of the basic assembly functions; registers, memories; stack; tables as per `WASM` specification
