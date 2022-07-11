@@ -5,7 +5,14 @@ TODO(yk): this page is not done yet
 # List of concepts
 
 * Objectness
-  * [[Concept: Objects]]
+  * [[Concept: Objects]] - Objects exist as entities parseable by e.g. color continuity or spatial congigutity
+  * [[Concept: Object cohesion]] - Objects move as continuous, connected, bounded wholes
+  * [[Concept: Object persistence]] - Objects persist, even in the presence of noise or occlusions by other objects, or from input to output
+  * [[Concept: Object transformation]] - Objects can be transformed from input to output, e.g. in shape or color
+  * [[Concept: Object contact]] - Objects can get into contact and interact upon contact (e.g. changing direction or stopping)
+
+* Misc
+  * [[Concept: Partitions]] - Parsing the grid into zones / regions
 
 # Core Knowledge
 [Core Knowledge](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-7687.2007.00569.x) identifies four broad categories of innate assumptions that form the foundations of human cognition, and which are largely shared by our non-human relatives:
