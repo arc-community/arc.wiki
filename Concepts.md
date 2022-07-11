@@ -13,10 +13,33 @@ TODO(yk): this page is not done yet
 
 * Goal-directedness
   * [[Concept: Agents]] - Objects can be agents that try to achieve some goal (i.e. go somewhere in the shortest path)
+  * [[Concept: Agent efficiency]] - Agents pursue their goals with efficiency
+  * [[Concept: Agent contingency]] - Not sure what it means, maybe agents act conditional on external events? 
+  * [[Concept: Agent reciprocity]] - Agents reciprocate / copy actions of other agents
+
+* Numbers and counting
+  * [[Concept: Numbers]] - Small numbers in ARC, up to 10
+  * [[Concept: Counting]] - Counting things of any modality
+  * [[Concept: Sorting]] - Ordering things by count or other properties
+  * [[Concept: Comparing numbers]] - Larger, smaller, or equality relations
+  * [[Concept: Math]] - Addition and subtraction
 
 * Misc
   * [[Concept: Partitions]] - Parsing the grid into zones / regions
   * [[Concept: Time]] - A situation evolves in time from input to output
+  * [[Concept: Repetition]] - Something being repeated a number or infinitely many times
+  * [[Concept: Copy]] - Copying something somewhere
+  * [[Concept: Gravity]] - Pulling things into a direction, maybe related to projection below
+
+* Basic geometry and topology
+  * [[Concept: Lines]]
+  * [[Concept: Rectangular shapes]]
+  * [[Concept: Shape scaling]] - Up- or downscaling
+  * [[Concept: Shape distortions]] - Elastic distortions, elongations, contractions, etc.
+  * [[Concept: Containment]] - Shapes containing each other, or being inside or outside a perimiter
+  * [[Concept: Connecting points]] - Drawing lines and connecting points
+  * [[Concept: Projection]] - e.g. orthogonal projection
+
 
 # Core Knowledge
 [Core Knowledge](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-7687.2007.00569.x) identifies four broad categories of innate assumptions that form the foundations of human cognition, and which are largely shared by our non-human relatives:
