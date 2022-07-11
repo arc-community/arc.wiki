@@ -11,8 +11,12 @@ TODO(yk): this page is not done yet
   * [[Concept: Object transformation]] - Objects can be transformed from input to output, e.g. in shape or color
   * [[Concept: Object contact]] - Objects can get into contact and interact upon contact (e.g. changing direction or stopping)
 
+* Goal-directedness
+  * [[Concept: Agents]] - Objects can be agents that try to achieve some goal (i.e. go somewhere in the shortest path)
+
 * Misc
   * [[Concept: Partitions]] - Parsing the grid into zones / regions
+  * [[Concept: Time]] - A situation evolves in time from input to output
 
 # Core Knowledge
 [Core Knowledge](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-7687.2007.00569.x) identifies four broad categories of innate assumptions that form the foundations of human cognition, and which are largely shared by our non-human relatives:
