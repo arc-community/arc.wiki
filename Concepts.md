@@ -10,6 +10,7 @@ TODO(yk): this page is not done yet
   * [[Concept: Object persistence]] - Objects persist, even in the presence of noise or occlusions by other objects, or from input to output
   * [[Concept: Object transformation]] - Objects can be transformed from input to output, e.g. in shape or color
   * [[Concept: Object contact]] - Objects can get into contact and interact upon contact (e.g. changing direction or stopping)
+  * [[Concept: Object class]] - Objects can belong to a class that shares properties
 
 * Goal-directedness
   * [[Concept: Agents]] - Objects can be agents that try to achieve some goal (i.e. go somewhere in the shortest path)
