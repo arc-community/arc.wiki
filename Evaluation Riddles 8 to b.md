@@ -1,100 +1,100 @@
-| Riddle | Link | Done | 
-| --- | --- | --- |
-| 817e6c09 | [[Riddle\_Evaluation\_817e6c09]] | |
-| 81c0276b | [[Riddle\_Evaluation\_81c0276b]] | |
-| 833dafe3 | [[Riddle\_Evaluation\_833dafe3]] | |
-| 845d6e51 | [[Riddle\_Evaluation\_845d6e51]] | |
-| 84db8fc4 | [[Riddle\_Evaluation\_84db8fc4]] | |
-| 84f2aca1 | [[Riddle\_Evaluation\_84f2aca1]] | |
-| 8597cfd7 | [[Riddle\_Evaluation\_8597cfd7]] | |
-| 85b81ff1 | [[Riddle\_Evaluation\_85b81ff1]] | |
-| 85fa5666 | [[Riddle\_Evaluation\_85fa5666]] | |
-| 8719f442 | [[Riddle\_Evaluation\_8719f442]] | |
-| 88207623 | [[Riddle\_Evaluation\_88207623]] | |
-| 891232d6 | [[Riddle\_Evaluation\_891232d6]] | |
-| 896d5239 | [[Riddle\_Evaluation\_896d5239]] | |
-| 8a371977 | [[Riddle\_Evaluation\_8a371977]] | |
-| 8b28cd80 | [[Riddle\_Evaluation\_8b28cd80]] | |
-| 8ba14f53 | [[Riddle\_Evaluation\_8ba14f53]] | |
-| 8cb8642d | [[Riddle\_Evaluation\_8cb8642d]] | |
-| 8dae5dfc | [[Riddle\_Evaluation\_8dae5dfc]] | |
-| 8e2edd66 | [[Riddle\_Evaluation\_8e2edd66]] | |
-| 8ee62060 | [[Riddle\_Evaluation\_8ee62060]] | |
-| 8fbca751 | [[Riddle\_Evaluation\_8fbca751]] | |
-| 90347967 | [[Riddle\_Evaluation\_90347967]] | |
-| 903d1b4a | [[Riddle\_Evaluation\_903d1b4a]] | |
-| 9110e3c5 | [[Riddle\_Evaluation\_9110e3c5]] | |
-| 917bccba | [[Riddle\_Evaluation\_917bccba]] | |
-| 929ab4e9 | [[Riddle\_Evaluation\_929ab4e9]] | |
-| 92e50de0 | [[Riddle\_Evaluation\_92e50de0]] | |
-| 9356391f | [[Riddle\_Evaluation\_9356391f]] | |
-| 93b4f4b3 | [[Riddle\_Evaluation\_93b4f4b3]] | |
-| 93c31fbe | [[Riddle\_Evaluation\_93c31fbe]] | |
-| 94133066 | [[Riddle\_Evaluation\_94133066]] | |
-| 94414823 | [[Riddle\_Evaluation\_94414823]] | |
-| 94be5b80 | [[Riddle\_Evaluation\_94be5b80]] | |
-| 95a58926 | [[Riddle\_Evaluation\_95a58926]] | |
-| 963f59bc | [[Riddle\_Evaluation\_963f59bc]] | |
-| 96a8c0cd | [[Riddle\_Evaluation\_96a8c0cd]] | |
-| 97239e3d | [[Riddle\_Evaluation\_97239e3d]] | |
-| 9772c176 | [[Riddle\_Evaluation\_9772c176]] | |
-| 981571dc | [[Riddle\_Evaluation\_981571dc]] | |
-| 992798f6 | [[Riddle\_Evaluation\_992798f6]] | |
-| 99306f82 | [[Riddle\_Evaluation\_99306f82]] | |
-| 9a4bb226 | [[Riddle\_Evaluation\_9a4bb226]] | |
-| 9b2a60aa | [[Riddle\_Evaluation\_9b2a60aa]] | |
-| 9b365c51 | [[Riddle\_Evaluation\_9b365c51]] | x |
-| 9b4c17c4 | [[Riddle\_Evaluation\_9b4c17c4]] | |
-| 9bebae7a | [[Riddle\_Evaluation\_9bebae7a]] | |
-| 9c1e755f | [[Riddle\_Evaluation\_9c1e755f]] | |
-| 9c56f360 | [[Riddle\_Evaluation\_9c56f360]] | |
-| 9caba7c3 | [[Riddle\_Evaluation\_9caba7c3]] | |
-| 9ddd00f0 | [[Riddle\_Evaluation\_9ddd00f0]] | |
-| 9def23fe | [[Riddle\_Evaluation\_9def23fe]] | |
-| 9f27f097 | [[Riddle\_Evaluation\_9f27f097]] | |
-| a04b2602 | [[Riddle\_Evaluation\_a04b2602]] | |
-| a096bf4d | [[Riddle\_Evaluation\_a096bf4d]] | |
-| a3f84088 | [[Riddle\_Evaluation\_a3f84088]] | |
-| a406ac07 | [[Riddle\_Evaluation\_a406ac07]] | |
-| a57f2f04 | [[Riddle\_Evaluation\_a57f2f04]] | |
-| a59b95c0 | [[Riddle\_Evaluation\_a59b95c0]] | |
-| a680ac02 | [[Riddle\_Evaluation\_a680ac02]] | |
-| a8610ef7 | [[Riddle\_Evaluation\_a8610ef7]] | |
-| a934301b | [[Riddle\_Evaluation\_a934301b]] | |
-| aa18de87 | [[Riddle\_Evaluation\_aa18de87]] | |
-| aa300dc3 | [[Riddle\_Evaluation\_aa300dc3]] | |
-| aa4ec2a5 | [[Riddle\_Evaluation\_aa4ec2a5]] | |
-| aab50785 | [[Riddle\_Evaluation\_aab50785]] | |
-| ac0c5833 | [[Riddle\_Evaluation\_ac0c5833]] | |
-| ac2e8ecf | [[Riddle\_Evaluation\_ac2e8ecf]] | |
-| ac3e2b04 | [[Riddle\_Evaluation\_ac3e2b04]] | |
-| ac605cbb | [[Riddle\_Evaluation\_ac605cbb]] | |
-| ad7e01d0 | [[Riddle\_Evaluation\_ad7e01d0]] | |
-| ae58858e | [[Riddle\_Evaluation\_ae58858e]] | |
-| aee291af | [[Riddle\_Evaluation\_aee291af]] | |
-| af22c60d | [[Riddle\_Evaluation\_af22c60d]] | |
-| af24b4cc | [[Riddle\_Evaluation\_af24b4cc]] | |
-| b0722778 | [[Riddle\_Evaluation\_b0722778]] | |
-| b0f4d537 | [[Riddle\_Evaluation\_b0f4d537]] | |
-| b15fca0b | [[Riddle\_Evaluation\_b15fca0b]] | |
-| b1fc8b8e | [[Riddle\_Evaluation\_b1fc8b8e]] | |
-| b20f7c8b | [[Riddle\_Evaluation\_b20f7c8b]] | |
-| b457fec5 | [[Riddle\_Evaluation\_b457fec5]] | |
-| b4a43f3b | [[Riddle\_Evaluation\_b4a43f3b]] | |
-| b7999b51 | [[Riddle\_Evaluation\_b7999b51]] | |
-| b7cb93ac | [[Riddle\_Evaluation\_b7cb93ac]] | |
-| b7f8a4d8 | [[Riddle\_Evaluation\_b7f8a4d8]] | |
-| b7fb29bc | [[Riddle\_Evaluation\_b7fb29bc]] | |
-| b942fd60 | [[Riddle\_Evaluation\_b942fd60]] | |
-| b9630600 | [[Riddle\_Evaluation\_b9630600]] | |
-| ba9d41b8 | [[Riddle\_Evaluation\_ba9d41b8]] | |
-| baf41dbf | [[Riddle\_Evaluation\_baf41dbf]] | |
-| bb52a14b | [[Riddle\_Evaluation\_bb52a14b]] | |
-| bbb1b8b6 | [[Riddle\_Evaluation\_bbb1b8b6]] | |
-| bc4146bd | [[Riddle\_Evaluation\_bc4146bd]] | |
-| bcb3040b | [[Riddle\_Evaluation\_bcb3040b]] | |
-| bd14c3bf | [[Riddle\_Evaluation\_bd14c3bf]] | |
-| be03b35f | [[Riddle\_Evaluation\_be03b35f]] | |
-| bf32578f | [[Riddle\_Evaluation\_bf32578f]] | |
-| bf699163 | [[Riddle\_Evaluation\_bf699163]] | |
-| bf89d739 | [[Riddle\_Evaluation\_bf89d739]] | |
+| Riddle | Link | Done | ice-dsl | 
+| --- | --- | --- | --- |
+| 817e6c09 | [[Riddle\_Evaluation\_817e6c09]] | | -1 |
+| 81c0276b | [[Riddle\_Evaluation\_81c0276b]] | | 3 |
+| 833dafe3 | [[Riddle\_Evaluation\_833dafe3]] | | 3 |
+| 845d6e51 | [[Riddle\_Evaluation\_845d6e51]] | | -1 |
+| 84db8fc4 | [[Riddle\_Evaluation\_84db8fc4]] | | 3 |
+| 84f2aca1 | [[Riddle\_Evaluation\_84f2aca1]] | | -1 |
+| 8597cfd7 | [[Riddle\_Evaluation\_8597cfd7]] | | 3 |
+| 85b81ff1 | [[Riddle\_Evaluation\_85b81ff1]] | | -1 |
+| 85fa5666 | [[Riddle\_Evaluation\_85fa5666]] | | -1 |
+| 8719f442 | [[Riddle\_Evaluation\_8719f442]] | | -1 |
+| 88207623 | [[Riddle\_Evaluation\_88207623]] | | -1 |
+| 891232d6 | [[Riddle\_Evaluation\_891232d6]] | | -1 |
+| 896d5239 | [[Riddle\_Evaluation\_896d5239]] | | -1 |
+| 8a371977 | [[Riddle\_Evaluation\_8a371977]] | | 3 |
+| 8b28cd80 | [[Riddle\_Evaluation\_8b28cd80]] | | -1 |
+| 8ba14f53 | [[Riddle\_Evaluation\_8ba14f53]] | | 3 |
+| 8cb8642d | [[Riddle\_Evaluation\_8cb8642d]] | | -1 |
+| 8dae5dfc | [[Riddle\_Evaluation\_8dae5dfc]] | | -1 |
+| 8e2edd66 | [[Riddle\_Evaluation\_8e2edd66]] | | 3 |
+| 8ee62060 | [[Riddle\_Evaluation\_8ee62060]] | | 3 |
+| 8fbca751 | [[Riddle\_Evaluation\_8fbca751]] | | -1 |
+| 90347967 | [[Riddle\_Evaluation\_90347967]] | | -1 |
+| 903d1b4a | [[Riddle\_Evaluation\_903d1b4a]] | | 3 |
+| 9110e3c5 | [[Riddle\_Evaluation\_9110e3c5]] | | 23 |
+| 917bccba | [[Riddle\_Evaluation\_917bccba]] | | 3 |
+| 929ab4e9 | [[Riddle\_Evaluation\_929ab4e9]] | | 3 |
+| 92e50de0 | [[Riddle\_Evaluation\_92e50de0]] | | -1 |
+| 9356391f | [[Riddle\_Evaluation\_9356391f]] | | -1 |
+| 93b4f4b3 | [[Riddle\_Evaluation\_93b4f4b3]] | | -1 |
+| 93c31fbe | [[Riddle\_Evaluation\_93c31fbe]] | | 3 |
+| 94133066 | [[Riddle\_Evaluation\_94133066]] | | 33 |
+| 94414823 | [[Riddle\_Evaluation\_94414823]] | | 3 |
+| 94be5b80 | [[Riddle\_Evaluation\_94be5b80]] | | -1 |
+| 95a58926 | [[Riddle\_Evaluation\_95a58926]] | | 3 |
+| 963f59bc | [[Riddle\_Evaluation\_963f59bc]] | | -1 |
+| 96a8c0cd | [[Riddle\_Evaluation\_96a8c0cd]] | | -1 |
+| 97239e3d | [[Riddle\_Evaluation\_97239e3d]] | | -1 |
+| 9772c176 | [[Riddle\_Evaluation\_9772c176]] | | -1 |
+| 981571dc | [[Riddle\_Evaluation\_981571dc]] | | 3 |
+| 992798f6 | [[Riddle\_Evaluation\_992798f6]] | | -1 |
+| 99306f82 | [[Riddle\_Evaluation\_99306f82]] | | -1 |
+| 9a4bb226 | [[Riddle\_Evaluation\_9a4bb226]] | | 3 |
+| 9b2a60aa | [[Riddle\_Evaluation\_9b2a60aa]] | | -1 |
+| 9b365c51 | [[Riddle\_Evaluation\_9b365c51]] | x | -1 |
+| 9b4c17c4 | [[Riddle\_Evaluation\_9b4c17c4]] | | -1 |
+| 9bebae7a | [[Riddle\_Evaluation\_9bebae7a]] | | -1 |
+| 9c1e755f | [[Riddle\_Evaluation\_9c1e755f]] | | 33 |
+| 9c56f360 | [[Riddle\_Evaluation\_9c56f360]] | | -1 |
+| 9caba7c3 | [[Riddle\_Evaluation\_9caba7c3]] | | -1 |
+| 9ddd00f0 | [[Riddle\_Evaluation\_9ddd00f0]] | | -1 |
+| 9def23fe | [[Riddle\_Evaluation\_9def23fe]] | | 33 |
+| 9f27f097 | [[Riddle\_Evaluation\_9f27f097]] | | 4 |
+| a04b2602 | [[Riddle\_Evaluation\_a04b2602]] | | -1 |
+| a096bf4d | [[Riddle\_Evaluation\_a096bf4d]] | | -1 |
+| a3f84088 | [[Riddle\_Evaluation\_a3f84088]] | | -1 |
+| a406ac07 | [[Riddle\_Evaluation\_a406ac07]] | | 3 |
+| a57f2f04 | [[Riddle\_Evaluation\_a57f2f04]] | | -1 |
+| a59b95c0 | [[Riddle\_Evaluation\_a59b95c0]] | | 3 |
+| a680ac02 | [[Riddle\_Evaluation\_a680ac02]] | | 3 |
+| a8610ef7 | [[Riddle\_Evaluation\_a8610ef7]] | | -1 |
+| a934301b | [[Riddle\_Evaluation\_a934301b]] | | 23 |
+| aa18de87 | [[Riddle\_Evaluation\_aa18de87]] | | 3 |
+| aa300dc3 | [[Riddle\_Evaluation\_aa300dc3]] | | -1 |
+| aa4ec2a5 | [[Riddle\_Evaluation\_aa4ec2a5]] | | 3 |
+| aab50785 | [[Riddle\_Evaluation\_aab50785]] | | -1 |
+| ac0c5833 | [[Riddle\_Evaluation\_ac0c5833]] | | -1 |
+| ac2e8ecf | [[Riddle\_Evaluation\_ac2e8ecf]] | | -1 |
+| ac3e2b04 | [[Riddle\_Evaluation\_ac3e2b04]] | | -1 |
+| ac605cbb | [[Riddle\_Evaluation\_ac605cbb]] | | -1 |
+| ad7e01d0 | [[Riddle\_Evaluation\_ad7e01d0]] | | 3 |
+| ae58858e | [[Riddle\_Evaluation\_ae58858e]] | | 3 |
+| aee291af | [[Riddle\_Evaluation\_aee291af]] | | -1 |
+| af22c60d | [[Riddle\_Evaluation\_af22c60d]] | | 3 |
+| af24b4cc | [[Riddle\_Evaluation\_af24b4cc]] | | 3 |
+| b0722778 | [[Riddle\_Evaluation\_b0722778]] | | -1 |
+| b0f4d537 | [[Riddle\_Evaluation\_b0f4d537]] | | -1 |
+| b15fca0b | [[Riddle\_Evaluation\_b15fca0b]] | | -1 |
+| b1fc8b8e | [[Riddle\_Evaluation\_b1fc8b8e]] | | 3 |
+| b20f7c8b | [[Riddle\_Evaluation\_b20f7c8b]] | | -1 |
+| b457fec5 | [[Riddle\_Evaluation\_b457fec5]] | | -1 |
+| b4a43f3b | [[Riddle\_Evaluation\_b4a43f3b]] | | -1 |
+| b7999b51 | [[Riddle\_Evaluation\_b7999b51]] | | -1 |
+| b7cb93ac | [[Riddle\_Evaluation\_b7cb93ac]] | | -1 |
+| b7f8a4d8 | [[Riddle\_Evaluation\_b7f8a4d8]] | | 3 |
+| b7fb29bc | [[Riddle\_Evaluation\_b7fb29bc]] | | -1 |
+| b942fd60 | [[Riddle\_Evaluation\_b942fd60]] | | -1 |
+| b9630600 | [[Riddle\_Evaluation\_b9630600]] | | -1 |
+| ba9d41b8 | [[Riddle\_Evaluation\_ba9d41b8]] | | 3 |
+| baf41dbf | [[Riddle\_Evaluation\_baf41dbf]] | | -1 |
+| bb52a14b | [[Riddle\_Evaluation\_bb52a14b]] | | -1 |
+| bbb1b8b6 | [[Riddle\_Evaluation\_bbb1b8b6]] | | 3 |
+| bc4146bd | [[Riddle\_Evaluation\_bc4146bd]] | | 3 |
+| bcb3040b | [[Riddle\_Evaluation\_bcb3040b]] | | -1 |
+| bd14c3bf | [[Riddle\_Evaluation\_bd14c3bf]] | | -1 |
+| be03b35f | [[Riddle\_Evaluation\_be03b35f]] | | 3 |
+| bf32578f | [[Riddle\_Evaluation\_bf32578f]] | | 3 |
+| bf699163 | [[Riddle\_Evaluation\_bf699163]] | | -1 |
+| bf89d739 | [[Riddle\_Evaluation\_bf89d739]] | | -1 |

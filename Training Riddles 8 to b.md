@@ -1,109 +1,109 @@
-| Riddle | Link | Done | 
-| --- | --- | --- |
-| 80af3007 | [[Riddle\_Training\_80af3007]] | |
-| 810b9b61 | [[Riddle\_Training\_810b9b61]] | |
-| 82819916 | [[Riddle\_Training\_82819916]] | |
-| 83302e8f | [[Riddle\_Training\_83302e8f]] | |
-| 834ec97d | [[Riddle\_Training\_834ec97d]] | |
-| 8403a5d5 | [[Riddle\_Training\_8403a5d5]] | |
-| 846bdb03 | [[Riddle\_Training\_846bdb03]] | |
-| 855e0971 | [[Riddle\_Training\_855e0971]] | |
-| 85c4e7cd | [[Riddle\_Training\_85c4e7cd]] | |
-| 868de0fa | [[Riddle\_Training\_868de0fa]] | |
-| 8731374e | [[Riddle\_Training\_8731374e]] | |
-| 88a10436 | [[Riddle\_Training\_88a10436]] | |
-| 88a62173 | [[Riddle\_Training\_88a62173]] | |
-| 890034e9 | [[Riddle\_Training\_890034e9]] | |
-| 8a004b2b | [[Riddle\_Training\_8a004b2b]] | |
-| 8be77c9e | [[Riddle\_Training\_8be77c9e]] | |
-| 8d5021e8 | [[Riddle\_Training\_8d5021e8]] | |
-| 8d510a79 | [[Riddle\_Training\_8d510a79]] | |
-| 8e1813be | [[Riddle\_Training\_8e1813be]] | |
-| 8e5a5113 | [[Riddle\_Training\_8e5a5113]] | |
-| 8eb1be9a | [[Riddle\_Training\_8eb1be9a]] | |
-| 8efcae92 | [[Riddle\_Training\_8efcae92]] | |
-| 8f2ea7aa | [[Riddle\_Training\_8f2ea7aa]] | |
-| 90c28cc7 | [[Riddle\_Training\_90c28cc7]] | |
-| 90f3ed37 | [[Riddle\_Training\_90f3ed37]] | |
-| 913fb3ed | [[Riddle\_Training\_913fb3ed]] | |
-| 91413438 | [[Riddle\_Training\_91413438]] | |
-| 91714a58 | [[Riddle\_Training\_91714a58]] | |
-| 9172f3a0 | [[Riddle\_Training\_9172f3a0]] | |
-| 928ad970 | [[Riddle\_Training\_928ad970]] | |
-| 93b581b8 | [[Riddle\_Training\_93b581b8]] | |
-| 941d9a10 | [[Riddle\_Training\_941d9a10]] | |
-| 94f9d214 | [[Riddle\_Training\_94f9d214]] | |
-| 952a094c | [[Riddle\_Training\_952a094c]] | |
-| 9565186b | [[Riddle\_Training\_9565186b]] | |
-| 95990924 | [[Riddle\_Training\_95990924]] | |
-| 963e52fc | [[Riddle\_Training\_963e52fc]] | |
-| 97999447 | [[Riddle\_Training\_97999447]] | |
-| 97a05b5b | [[Riddle\_Training\_97a05b5b]] | |
-| 98cf29f8 | [[Riddle\_Training\_98cf29f8]] | |
-| 995c5fa3 | [[Riddle\_Training\_995c5fa3]] | |
-| 99b1bc43 | [[Riddle\_Training\_99b1bc43]] | |
-| 99fa7670 | [[Riddle\_Training\_99fa7670]] | |
-| 9aec4887 | [[Riddle\_Training\_9aec4887]] | |
-| 9af7a82c | [[Riddle\_Training\_9af7a82c]] | |
-| 9d9215db | [[Riddle\_Training\_9d9215db]] | |
-| 9dfd6313 | [[Riddle\_Training\_9dfd6313]] | |
-| 9ecd008a | [[Riddle\_Training\_9ecd008a]] | |
-| 9edfc990 | [[Riddle\_Training\_9edfc990]] | |
-| 9f236235 | [[Riddle\_Training\_9f236235]] | |
-| a1570a43 | [[Riddle\_Training\_a1570a43]] | |
-| a2fd1cf0 | [[Riddle\_Training\_a2fd1cf0]] | |
-| a3325580 | [[Riddle\_Training\_a3325580]] | |
-| a3df8b1e | [[Riddle\_Training\_a3df8b1e]] | |
-| a416b8f3 | [[Riddle\_Training\_a416b8f3]] | |
-| a48eeaf7 | [[Riddle\_Training\_a48eeaf7]] | |
-| a5313dff | [[Riddle\_Training\_a5313dff]] | |
-| a5f85a15 | [[Riddle\_Training\_a5f85a15]] | |
-| a61ba2ce | [[Riddle\_Training\_a61ba2ce]] | |
-| a61f2674 | [[Riddle\_Training\_a61f2674]] | |
-| a64e4611 | [[Riddle\_Training\_a64e4611]] | |
-| a65b410d | [[Riddle\_Training\_a65b410d]] | |
-| a68b268e | [[Riddle\_Training\_a68b268e]] | |
-| a699fb00 | [[Riddle\_Training\_a699fb00]] | |
-| a740d043 | [[Riddle\_Training\_a740d043]] | |
-| a78176bb | [[Riddle\_Training\_a78176bb]] | |
-| a79310a0 | [[Riddle\_Training\_a79310a0]] | |
-| a85d4709 | [[Riddle\_Training\_a85d4709]] | |
-| a87f7484 | [[Riddle\_Training\_a87f7484]] | |
-| a8c38be5 | [[Riddle\_Training\_a8c38be5]] | |
-| a8d7556c | [[Riddle\_Training\_a8d7556c]] | |
-| a9f96cdd | [[Riddle\_Training\_a9f96cdd]] | |
-| aabf363d | [[Riddle\_Training\_aabf363d]] | |
-| aba27056 | [[Riddle\_Training\_aba27056]] | |
-| ac0a08a4 | [[Riddle\_Training\_ac0a08a4]] | |
-| ae3edfdc | [[Riddle\_Training\_ae3edfdc]] | |
-| ae4f1146 | [[Riddle\_Training\_ae4f1146]] | |
-| aedd82e4 | [[Riddle\_Training\_aedd82e4]] | |
-| af902bf9 | [[Riddle\_Training\_af902bf9]] | |
-| b0c4d837 | [[Riddle\_Training\_b0c4d837]] | |
-| b190f7f5 | [[Riddle\_Training\_b190f7f5]] | |
-| b1948b0a | [[Riddle\_Training\_b1948b0a]] | |
-| b230c067 | [[Riddle\_Training\_b230c067]] | |
-| b27ca6d3 | [[Riddle\_Training\_b27ca6d3]] | |
-| b2862040 | [[Riddle\_Training\_b2862040]] | |
-| b527c5c6 | [[Riddle\_Training\_b527c5c6]] | |
-| b548a754 | [[Riddle\_Training\_b548a754]] | |
-| b60334d2 | [[Riddle\_Training\_b60334d2]] | |
-| b6afb2da | [[Riddle\_Training\_b6afb2da]] | |
-| b7249182 | [[Riddle\_Training\_b7249182]] | |
-| b775ac94 | [[Riddle\_Training\_b775ac94]] | |
-| b782dc8a | [[Riddle\_Training\_b782dc8a]] | |
-| b8825c91 | [[Riddle\_Training\_b8825c91]] | |
-| b8cdaf2b | [[Riddle\_Training\_b8cdaf2b]] | |
-| b91ae062 | [[Riddle\_Training\_b91ae062]] | |
-| b94a9452 | [[Riddle\_Training\_b94a9452]] | |
-| b9b7f026 | [[Riddle\_Training\_b9b7f026]] | |
-| ba26e723 | [[Riddle\_Training\_ba26e723]] | |
-| ba97ae07 | [[Riddle\_Training\_ba97ae07]] | |
-| bb43febb | [[Riddle\_Training\_bb43febb]] | |
-| bbc9ae5d | [[Riddle\_Training\_bbc9ae5d]] | |
-| bc1d5164 | [[Riddle\_Training\_bc1d5164]] | |
-| bd4472b8 | [[Riddle\_Training\_bd4472b8]] | |
-| bda2d7a6 | [[Riddle\_Training\_bda2d7a6]] | |
-| bdad9b1f | [[Riddle\_Training\_bdad9b1f]] | |
-| be94b721 | [[Riddle\_Training\_be94b721]] | |
-| beb8660c | [[Riddle\_Training\_beb8660c]] | |
+| Riddle | Link | Done | ice-dsl | 
+| --- | --- | --- | --- |
+| 80af3007 | [[Riddle\_Training\_80af3007]] | | 3 |
+| 810b9b61 | [[Riddle\_Training\_810b9b61]] | | 3 |
+| 82819916 | [[Riddle\_Training\_82819916]] | | -1 |
+| 83302e8f | [[Riddle\_Training\_83302e8f]] | | 3 |
+| 834ec97d | [[Riddle\_Training\_834ec97d]] | | 4 |
+| 8403a5d5 | [[Riddle\_Training\_8403a5d5]] | | -1 |
+| 846bdb03 | [[Riddle\_Training\_846bdb03]] | | -1 |
+| 855e0971 | [[Riddle\_Training\_855e0971]] | | -1 |
+| 85c4e7cd | [[Riddle\_Training\_85c4e7cd]] | | -1 |
+| 868de0fa | [[Riddle\_Training\_868de0fa]] | | -1 |
+| 8731374e | [[Riddle\_Training\_8731374e]] | | -1 |
+| 88a10436 | [[Riddle\_Training\_88a10436]] | | -1 |
+| 88a62173 | [[Riddle\_Training\_88a62173]] | | 3 |
+| 890034e9 | [[Riddle\_Training\_890034e9]] | | -1 |
+| 8a004b2b | [[Riddle\_Training\_8a004b2b]] | | -1 |
+| 8be77c9e | [[Riddle\_Training\_8be77c9e]] | | 3 |
+| 8d5021e8 | [[Riddle\_Training\_8d5021e8]] | | 3 |
+| 8d510a79 | [[Riddle\_Training\_8d510a79]] | | 3 |
+| 8e1813be | [[Riddle\_Training\_8e1813be]] | | 3 |
+| 8e5a5113 | [[Riddle\_Training\_8e5a5113]] | | 3 |
+| 8eb1be9a | [[Riddle\_Training\_8eb1be9a]] | | 3 |
+| 8efcae92 | [[Riddle\_Training\_8efcae92]] | | 3 |
+| 8f2ea7aa | [[Riddle\_Training\_8f2ea7aa]] | | 3 |
+| 90c28cc7 | [[Riddle\_Training\_90c28cc7]] | | 3 |
+| 90f3ed37 | [[Riddle\_Training\_90f3ed37]] | | -1 |
+| 913fb3ed | [[Riddle\_Training\_913fb3ed]] | | -1 |
+| 91413438 | [[Riddle\_Training\_91413438]] | | -1 |
+| 91714a58 | [[Riddle\_Training\_91714a58]] | | -1 |
+| 9172f3a0 | [[Riddle\_Training\_9172f3a0]] | | 3 |
+| 928ad970 | [[Riddle\_Training\_928ad970]] | | 3 |
+| 93b581b8 | [[Riddle\_Training\_93b581b8]] | | -1 |
+| 941d9a10 | [[Riddle\_Training\_941d9a10]] | | -1 |
+| 94f9d214 | [[Riddle\_Training\_94f9d214]] | | 3 |
+| 952a094c | [[Riddle\_Training\_952a094c]] | | 3 |
+| 9565186b | [[Riddle\_Training\_9565186b]] | | 3 |
+| 95990924 | [[Riddle\_Training\_95990924]] | | -1 |
+| 963e52fc | [[Riddle\_Training\_963e52fc]] | | 3 |
+| 97999447 | [[Riddle\_Training\_97999447]] | | -1 |
+| 97a05b5b | [[Riddle\_Training\_97a05b5b]] | | -1 |
+| 98cf29f8 | [[Riddle\_Training\_98cf29f8]] | | 23 |
+| 995c5fa3 | [[Riddle\_Training\_995c5fa3]] | | -1 |
+| 99b1bc43 | [[Riddle\_Training\_99b1bc43]] | | 3 |
+| 99fa7670 | [[Riddle\_Training\_99fa7670]] | | 3 |
+| 9aec4887 | [[Riddle\_Training\_9aec4887]] | | -1 |
+| 9af7a82c | [[Riddle\_Training\_9af7a82c]] | | 4 |
+| 9d9215db | [[Riddle\_Training\_9d9215db]] | | -1 |
+| 9dfd6313 | [[Riddle\_Training\_9dfd6313]] | | 3 |
+| 9ecd008a | [[Riddle\_Training\_9ecd008a]] | | -1 |
+| 9edfc990 | [[Riddle\_Training\_9edfc990]] | | -1 |
+| 9f236235 | [[Riddle\_Training\_9f236235]] | | 3 |
+| a1570a43 | [[Riddle\_Training\_a1570a43]] | | -1 |
+| a2fd1cf0 | [[Riddle\_Training\_a2fd1cf0]] | | 3 |
+| a3325580 | [[Riddle\_Training\_a3325580]] | | -1 |
+| a3df8b1e | [[Riddle\_Training\_a3df8b1e]] | | -1 |
+| a416b8f3 | [[Riddle\_Training\_a416b8f3]] | | 3 |
+| a48eeaf7 | [[Riddle\_Training\_a48eeaf7]] | | -1 |
+| a5313dff | [[Riddle\_Training\_a5313dff]] | | 3 |
+| a5f85a15 | [[Riddle\_Training\_a5f85a15]] | | -1 |
+| a61ba2ce | [[Riddle\_Training\_a61ba2ce]] | | -1 |
+| a61f2674 | [[Riddle\_Training\_a61f2674]] | | -1 |
+| a64e4611 | [[Riddle\_Training\_a64e4611]] | | -1 |
+| a65b410d | [[Riddle\_Training\_a65b410d]] | | 3 |
+| a68b268e | [[Riddle\_Training\_a68b268e]] | | 3 |
+| a699fb00 | [[Riddle\_Training\_a699fb00]] | | 3 |
+| a740d043 | [[Riddle\_Training\_a740d043]] | | 3 |
+| a78176bb | [[Riddle\_Training\_a78176bb]] | | 23 |
+| a79310a0 | [[Riddle\_Training\_a79310a0]] | | 4 |
+| a85d4709 | [[Riddle\_Training\_a85d4709]] | | -1 |
+| a87f7484 | [[Riddle\_Training\_a87f7484]] | | 3 |
+| a8c38be5 | [[Riddle\_Training\_a8c38be5]] | | -1 |
+| a8d7556c | [[Riddle\_Training\_a8d7556c]] | | -1 |
+| a9f96cdd | [[Riddle\_Training\_a9f96cdd]] | | -1 |
+| aabf363d | [[Riddle\_Training\_aabf363d]] | | 3 |
+| aba27056 | [[Riddle\_Training\_aba27056]] | | -1 |
+| ac0a08a4 | [[Riddle\_Training\_ac0a08a4]] | | 3 |
+| ae3edfdc | [[Riddle\_Training\_ae3edfdc]] | | 23 |
+| ae4f1146 | [[Riddle\_Training\_ae4f1146]] | | 3 |
+| aedd82e4 | [[Riddle\_Training\_aedd82e4]] | | -1 |
+| af902bf9 | [[Riddle\_Training\_af902bf9]] | | 3 |
+| b0c4d837 | [[Riddle\_Training\_b0c4d837]] | | 23 |
+| b190f7f5 | [[Riddle\_Training\_b190f7f5]] | | 23 |
+| b1948b0a | [[Riddle\_Training\_b1948b0a]] | | 3 |
+| b230c067 | [[Riddle\_Training\_b230c067]] | | -1 |
+| b27ca6d3 | [[Riddle\_Training\_b27ca6d3]] | | -1 |
+| b2862040 | [[Riddle\_Training\_b2862040]] | | 3 |
+| b527c5c6 | [[Riddle\_Training\_b527c5c6]] | | -1 |
+| b548a754 | [[Riddle\_Training\_b548a754]] | | 3 |
+| b60334d2 | [[Riddle\_Training\_b60334d2]] | | -1 |
+| b6afb2da | [[Riddle\_Training\_b6afb2da]] | | 3 |
+| b7249182 | [[Riddle\_Training\_b7249182]] | | -1 |
+| b775ac94 | [[Riddle\_Training\_b775ac94]] | | -1 |
+| b782dc8a | [[Riddle\_Training\_b782dc8a]] | | 3 |
+| b8825c91 | [[Riddle\_Training\_b8825c91]] | | 3 |
+| b8cdaf2b | [[Riddle\_Training\_b8cdaf2b]] | | 4 |
+| b91ae062 | [[Riddle\_Training\_b91ae062]] | | 3 |
+| b94a9452 | [[Riddle\_Training\_b94a9452]] | | 3 |
+| b9b7f026 | [[Riddle\_Training\_b9b7f026]] | | -1 |
+| ba26e723 | [[Riddle\_Training\_ba26e723]] | | 3 |
+| ba97ae07 | [[Riddle\_Training\_ba97ae07]] | | 3 |
+| bb43febb | [[Riddle\_Training\_bb43febb]] | | 3 |
+| bbc9ae5d | [[Riddle\_Training\_bbc9ae5d]] | | 3 |
+| bc1d5164 | [[Riddle\_Training\_bc1d5164]] | | 3 |
+| bd4472b8 | [[Riddle\_Training\_bd4472b8]] | | -1 |
+| bda2d7a6 | [[Riddle\_Training\_bda2d7a6]] | | -1 |
+| bdad9b1f | [[Riddle\_Training\_bdad9b1f]] | | -1 |
+| be94b721 | [[Riddle\_Training\_be94b721]] | | 3 |
+| beb8660c | [[Riddle\_Training\_beb8660c]] | | -1 |
