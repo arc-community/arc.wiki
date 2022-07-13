@@ -61,7 +61,7 @@
 | 29623171 | [[Riddle\_Training\_29623171]] | | 3 |
 | 29c11459 | [[Riddle\_Training\_29c11459]] | | -1 |
 | 29ec7d0e | [[Riddle\_Training\_29ec7d0e]] | | 3 |
-| 2bcee788 | [[Riddle\_Training\_2bcee788]] | | -1 |
+| 2bcee788 | [[Riddle\_Training\_2bcee788]] | | 4 |
 | 2bee17df | [[Riddle\_Training\_2bee17df]] | | 3 |
 | 2c608aff | [[Riddle\_Training\_2c608aff]] | | -1 |
 | 2dc579da | [[Riddle\_Training\_2dc579da]] | | 3 |

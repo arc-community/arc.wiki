@@ -85,7 +85,7 @@
 | f25fbde4 | [[Riddle\_Training\_f25fbde4]] | | 3 |
 | f25ffba3 | [[Riddle\_Training\_f25ffba3]] | | 3 |
 | f2829549 | [[Riddle\_Training\_f2829549]] | | 3 |
-| f35d900a | [[Riddle\_Training\_f35d900a]] | | -1 |
+| f35d900a | [[Riddle\_Training\_f35d900a]] | | 4 |
 | f5b8619d | [[Riddle\_Training\_f5b8619d]] | | 3 |
 | f76d97a5 | [[Riddle\_Training\_f76d97a5]] | | 3 |
 | f8a8fe49 | [[Riddle\_Training\_f8a8fe49]] | | 3 |

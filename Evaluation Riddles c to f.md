@@ -74,7 +74,7 @@
 | e872b94a | [[Riddle\_Evaluation\_e872b94a]] | | 3 |
 | e88171ec | [[Riddle\_Evaluation\_e88171ec]] | | -1 |
 | e95e3d8e | [[Riddle\_Evaluation\_e95e3d8e]] | | 3 |
-| e99362f0 | [[Riddle\_Evaluation\_e99362f0]] | | -1 |
+| e99362f0 | [[Riddle\_Evaluation\_e99362f0]] | | 4 |
 | e9ac8c9e | [[Riddle\_Evaluation\_e9ac8c9e]] | | -1 |
 | e9b4f6fc | [[Riddle\_Evaluation\_e9b4f6fc]] | | -1 |
 | e9bb6954 | [[Riddle\_Evaluation\_e9bb6954]] | | -1 |

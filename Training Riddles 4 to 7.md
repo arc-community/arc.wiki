@@ -36,7 +36,7 @@
 | 543a7ed5 | [[Riddle\_Training\_543a7ed5]] | | 3 |
 | 54d82841 | [[Riddle\_Training\_54d82841]] | | 3 |
 | 54d9e175 | [[Riddle\_Training\_54d9e175]] | | -1 |
-| 5521c0d9 | [[Riddle\_Training\_5521c0d9]] | | -1 |
+| 5521c0d9 | [[Riddle\_Training\_5521c0d9]] | | 4 |
 | 5582e5ca | [[Riddle\_Training\_5582e5ca]] | | 3 |
 | 5614dbcf | [[Riddle\_Training\_5614dbcf]] | | 3 |
 | 56dc2b01 | [[Riddle\_Training\_56dc2b01]] | | 33 |
@@ -57,7 +57,7 @@
 | 662c240a | [[Riddle\_Training\_662c240a]] | | 3 |
 | 67385a82 | [[Riddle\_Training\_67385a82]] | | 3 |
 | 673ef223 | [[Riddle\_Training\_673ef223]] | | -1 |
-| 6773b310 | [[Riddle\_Training\_6773b310]] | | -1 |
+| 6773b310 | [[Riddle\_Training\_6773b310]] | | 4 |
 | 67a3c6ac | [[Riddle\_Training\_67a3c6ac]] | | 3 |
 | 67a423a3 | [[Riddle\_Training\_67a423a3]] | | 23 |
 | 67e8384a | [[Riddle\_Training\_67e8384a]] | | 3 |
