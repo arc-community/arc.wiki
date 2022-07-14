@@ -8,7 +8,7 @@ I see that the objects in the challenge panels are of the same shape and locatio
 
 I see that the objects in the response panels have different colour
 
-I classify this task as "recolour objects" which is a common task
+I classify this task as `recolour objects` which is a `common task`
 
 The difficulty here is that the colours are ordered, which is unusual. Typically, the colours carry no order with them. 
 
