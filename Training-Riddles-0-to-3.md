@@ -4,7 +4,7 @@
 | 00d62c1b | [[Riddle\_Training\_00d62c1b]] | x | 3 |
 | 017c7c7b | [[Riddle\_Training\_017c7c7b]] | x | 33 |
 | 025d127b | [[Riddle\_Training\_025d127b]] | x | 3 |
-| 045e512c | [[Riddle\_Training\_045e512c]] | | -1 |
+| 045e512c | [[Riddle\_Training\_045e512c]] | X | -1 |
 | 0520fde7 | [[Riddle\_Training\_0520fde7]] | | 3 |
 | 05269061 | [[Riddle\_Training\_05269061]] | x | 3 |
 | 05f2a901 | [[Riddle\_Training\_05f2a901]] | x | -1 |
