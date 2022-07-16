@@ -27,6 +27,7 @@
   * [[Concept: Repetition]] - Something being repeated a number or infinitely many times
   * [[Concept: Copy]] - Copying something somewhere
   * [[Concept: Gravity]] - Pulling things into a direction, maybe related to projection below
+  * [[Concept: Keying]] - One object is the key for an operation, for example the corner pixel indicates how to color the rest
 
 * Basic geometry and topology
   * [[Concept: Lines]]
