@@ -1,7 +1,3 @@
-
-
-TODO(yk): this page is not done yet
-
 # List of concepts
 
 * Objectness
