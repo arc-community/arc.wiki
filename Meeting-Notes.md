@@ -28,6 +28,9 @@
         - has transformations (like ice cuber) & feature generators
     - plan: try aleph program induction, allows us to take a model and create the prolog source code that would make that model work
     - opinion: if we add more ice-cuber-like functions, we can probably solve many of the tasks, but not really fruitful because it’s just hand-crafting
+- grey
+    - continues work on the fast DSL executor
+    - idea: could try "skill discovery" on the [OIES ](https://oeis.org/) the encyclopedia of integer sequences. The DSL is already mostly there, only need a good way to "find skills." -- this way would then be transferrable
 - futurisold
     - mypy in tests is 3 times faster than normal python
     - neuralhash: model by apple to match images, tried on arc to determine sample distances
