@@ -1,3 +1,97 @@
+## arc meetup july 20
+
+- andreaskoepf
+    - Completed first version of riddle generator, based on ice cuber dsl, set of functions included in brute-force search
+    - generate random graphs based on these functions
+    - 3 types:
+        - unary operations: 1 image input 1 output
+        - binary: 2 image input 1 output
+        - others: work with lists of images
+    - also generate random input candidates based on augmented versions of arc samples
+    - retry until no “outliers”
+    - synthetic examples so far are limited to tiny subset of functions as a starting point
+    - w/ Matteo figured out which of the ice cuber solution solves which ID
+    - started on implementing first neural approach
+    - opinion: we need to get the functions correct, the rest is solvable by RL / DL
+- asteriskCat
+    - looked at BWMD metric github
+    - BWMDs: embeddings dependent on IT quantities related to compression, euclidean distance between embeddings reflects probability of similarity in some space
+    - “compressing two things together to see how different they are”
+    - Idea: can guide MCTS by observing whether the test sample has been solved “in the same way” (information theoretically) as the train samples, or whether a particular MCTS branch is on the right track
+    - they used first-order statistics, but that’s probably not enough
+    - tunneling BWT can compress further
+    - assumption: we should handle transformations / statistics on strings like convolutions,
+    - extended BWT can handle transformation of multiple strings simultaneously
+- dmiles
+    - has tried working with arc in prolog
+    - “GOFAI” approach, implement rules & inference engine
+        - has transformations (like ice cuber) & feature generators
+    - plan: try aleph program induction, allows us to take a model and create the prolog source code that would make that model work
+    - opinion: if we add more ice-cuber-like functions, we can probably solve many of the tasks, but not really fruitful because it’s just hand-crafting
+- futurisold
+    - mypy in tests is 3 times faster than normal python
+    - neuralhash: model by apple to match images, tried on arc to determine sample distances
+        - did not work out well
+        - maybe related to the need to upscale images when using neuralhash
+        - tried on rotations / crops / etc. but neuralhash did not work to see whether images are similar for arc
+    - looked into open-endedness: keep inventing new complex tasks as you solve them
+        - Kenneth Stanley’s POET is foundational work in this
+        - new paper by Stanley: Evolution through large models [https://arxiv.org/abs/2206.08896](https://arxiv.org/abs/2206.08896)
+        - looking into python library for genetic programming, see if we can adapt ice cuber dsl to it, and continuously evolve more interesting or more “common sense” riddles, maybe also evolve new functions
+- Matteo (via text)
+    - I rewrote IceCuber solution into python (still needs to be debugged) to run search, record all steps in the graph and allow us to combine with other DSLs.
+    - I ran a depth 3 search in cpp over all functions and recorded the results (I can't control the order because of how optimised the code is, but I can control which functions are in the search). The results are in the github as a csv. I'll be adding the results to wiki pages when I get a chance, showing which combinations can lead to a solution.
+    - I'm in the middle of going through all the outputs in python and plotting how each step in the transformation looks. Will add the results to the wiki when I get a chance
+    - I tracked down derek larson and emailed him about collabing
+- Mohamed Osman
+    - took week off
+    - idea: hyperlearner: cross-validation plus auto-parameter tuner
+    - opinion: we have to look for end-to-end differentiable ideas
+- parapraxis
+    - explores use of language models to see how far we can get solving arc
+    - tried fine-tuning different models
+        - different gpt-models (openai) → costly
+            - work ok
+        - t5
+            - tended to make same-color board of dominant color
+        - bart
+            - not too bad
+        - gpt-j
+    - important: how to format the input
+        - numbers, letters, with and without spaces
+        - seems like letters or numbers without spaces might be the best
+    - data augmentation seems to help
+        - rotations, etc.
+    - to try next: train on synthetic data from andreas and see whether that can solve any of the “real” arc samples
+- sayhisam1
+    - is looking into gflownets
+- XMaster96
+    - idea: fine-tune a multi-modal system
+        - MAGMA: pick pre-trained language model, add adapters and image encoders & train on image-captioning tasks
+        - adds multi-modal understanding to language model, hopefully also things like objectness
+        - works for the company that created MAGMA and that company has larger models
+        - has done experiments on the larger models, but doesn’t have clearance to talk yet
+        - spoilers:
+            - having the MAGMA additions makes a huge difference
+            - andreas’ synthetic data makes a huge difference
+
+
+## 14 Jul 2022 Overview of current efforts/working directions
+- @AlexK looks for ways to learn “intuitive physics”
+- @parapraxis is evaluating and finetuning existing NLP models for zero-shot reasoning on ARC
+- @XMaster96 considers fine tuning a large image captioning models, maybe leveraging short video data
+- @0x000FF4 is working on  extracting features with an auto encoder to guide an evolutionary based program search
+- @futurisold recently tried creating graphs based on board decompositions, he wants to evaluate the performance gain of using pypy when working with the ice-dsl.
+@GRey is documenting his train of thoughts solving riddles and he started a library to expose the native CPP icecuber dsl to Python
+- @asteriskCat evaluates compression as an indirect distance/similarity metric between transformation-candidate outputs and ground truth or to generate addition input features of training pairs
+- @Yannic Kilcher worked on completing the documentation of the human priors mentioned in François Chollet’s measure of intelligence paper
+- @dmiles builds his own ARC DSL with feature extraction and transformations in prolog, for example works on riddles that contain superpixels (rectangular areas of same color)
+- @Matteo looked into the icecuber cpp implementation and it’s limitation
+- @Jammy3417 proposed solution strategies for riddles that were not solved with icecuber depth 4 brute force search: like using cellular automata (e.g. to solve maze/shortest path riddles)and mirroring with transparency for “masked inpainting riddles” (mostly symmetric patterns)
+- @Awesome_Ruler_007 tried out some things with NLP and generative models, proposed a logo generated with DALLE-2
+- @andreaskoepf created a first prototype of a synthetic dataset generator and ran all the icecuber search on all public ARC training and evaluation examples (documented as an addition column in the wiki of our arc repository) .
+
+
 ## Wed 13 Jul 2022 MN
 (notes taken by futurisold)
 
@@ -23,19 +117,3 @@
 - others
     - did Chollet put some priors into the riddles that even he didn't know about? 
     - more discussion on the concerns about the space complexity and the limitations of handcrafting rules
-
-
-## 14 Jul 2022 Overview of current efforts/working directions
-- @AlexK looks for ways to learn “intuitive physics”
-- @parapraxis is evaluating and finetuning existing NLP models for zero-shot reasoning on ARC
-- @XMaster96 considers fine tuning a large image captioning models, maybe leveraging short video data
-- @0x000FF4 is working on  extracting features with an auto encoder to guide an evolutionary based program search
-- @futurisold recently tried creating graphs based on board decompositions, he wants to evaluate the performance gain of using pypy when working with the ice-dsl.
-@GRey is documenting his train of thoughts solving riddles and he started a library to expose the native CPP icecuber dsl to Python
-- @asteriskCat evaluates compression as an indirect distance/similarity metric between transformation-candidate outputs and ground truth or to generate addition input features of training pairs
-- @Yannic Kilcher worked on completing the documentation of the human priors mentioned in François Chollet’s measure of intelligence paper
-- @dmiles builds his own ARC DSL with feature extraction and transformations in prolog, for example works on riddles that contain superpixels (rectangular areas of same color)
-- @Matteo looked into the icecuber cpp implementation and it’s limitation
-- @Jammy3417 proposed solution strategies for riddles that were not solved with icecuber depth 4 brute force search: like using cellular automata (e.g. to solve maze/shortest path riddles)and mirroring with transparency for “masked inpainting riddles” (mostly symmetric patterns)
-- @Awesome_Ruler_007 tried out some things with NLP and generative models, proposed a logo generated with DALLE-2
-- @andreaskoepf created a first prototype of a synthetic dataset generator and ran all the icecuber search on all public ARC training and evaluation examples (documented as an addition column in the wiki of our arc repository) .
