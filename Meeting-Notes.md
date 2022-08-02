@@ -1,3 +1,62 @@
+## arc meetup july 27
+
+- andreaskoepf
+    - perceiver based approach, on vacation
+- asteriskCat
+    - [http://www.mattmahoney.net/dc/text.html](http://www.mattmahoney.net/dc/text.html)
+    - compression benchmarking problem (hutter prize: 500k euros to compress wikipedia)
+    
+    (image here)
+    
+    - X_i and Y_i are input and output board i for riddle
+    - X_query is also an input board, Y_answer the network’s prediction
+    - process description specifies how to transform input into output
+    - backprop loss through process description extraction to learn process description
+- BeatriceBernardo
+    - found a bug: [https://volotat.github.io/ARC-Game/?task=evaluation%2F4852f2fa.json](https://volotat.github.io/ARC-Game/?task=evaluation%2F4852f2fa.json)
+    - example ID: 4852F2FA
+    - doesn’t seem to work with correct solution
+    - the online game doesn’t seem to have the correct answer
+    - the raw data seems to have the correct answer
+- Matteo
+    - converted ice cuber solution to python to visualize
+- Mohamed Osman
+    - working on hyperlearner
+    - hyperlearner: cross-validation, split dataset, cross-validate
+        - here dataset means a single riddle, and the samples are the data
+    - creating hyperparameter-tuners that choose augmentations, learning rates, etc. that improve cross-validation metrics
+- parapraxis
+    - took andreas’ dataset of simple transformations and fine-tuned BART & T5 models
+    - added simple data augmentations
+    - results: not great, best 2/1000 completely correct
+    - learned more about representing boards as strings
+        - number symbols seem to be better than letters, maybe due to tokenizers
+    - copying a grid task did not work well either
+    - looked at the correctness of the first N characters
+        - big difference between low and high N (low N ≤ 20 very good, high N bad)
+    - wants to look into connection of board representation to language
+    - also tried full text descriptions where a human describes the grid, works almost, but not entirely
+- futurisold
+    - working on POET
+- Jammy3417
+    - working on integrating Cellular Automata into DSL
+- Open Discussion
+    - Neural Turing Machines
+        - are they an option?
+        - [https://arxiv.org/pdf/1807.03819.pdf](https://arxiv.org/pdf/1807.03819.pdf) maybe related
+        - why have they gone out of fashion
+    - MuZero
+        - discovers “rules” of game itself
+        - what should be “one move”?
+    - GFlowNets
+        - distributional matching over graphs / discrete operations
+        - could be used to generate outputs? dsl applications?
+    - Ideas for data generation
+        - just sampling ice cuber makes riddles that are way out of distribution
+        - we could slightly modify or combine existing samples where we know the dsl solution
+        - c++ code uses heuristics to normalize colors
+        -
+
 ## arc meetup july 20
 
 - andreaskoepf
