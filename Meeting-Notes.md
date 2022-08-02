@@ -5,9 +5,9 @@
 - asteriskCat
     - [http://www.mattmahoney.net/dc/text.html](http://www.mattmahoney.net/dc/text.html)
     - compression benchmarking problem (hutter prize: 500k euros to compress wikipedia)
-    
-    (image here)
-    
+
+![asteriskCat architecture](https://user-images.githubusercontent.com/858040/182319993-ac8c8f4e-6985-4f11-8b7f-a8ca2c3cdd69.png)
+
     - X_i and Y_i are input and output board i for riddle
     - X_query is also an input board, Y_answer the network’s prediction
     - process description specifies how to transform input into output
