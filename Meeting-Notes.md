@@ -1,3 +1,42 @@
+## arc meetup aug 3
+
+- andreaskoepf
+  - First version of perceiver setup, 80% accuracy on multi label classification
+  - Look into different positional encodings
+- Asterisk cat
+  - Reviewed papers on neural turing machines and group theory for kernel methods
+  - Z order scan might be interesting for locality preserving hashing
+- Futurisold
+  - Looked into muzero
+  - Specifically paper on video compression, Agent self-competes. Muzero general
+  - Framed arc into gym env
+  - For now same-shape pairs
+  - Action: switch pixels 
+- Matteo
+  - Worked on data augmentation system everyone can use
+  - What is the extreme Version of data augmentation? Apply the full DSL Operations
+  - Evaluation on Andreas synthetic sets with augmentation and got about 15% correct with a ViT based on a 3d convent
+  - 30x30 output with extra padding class
+  - Cost function seems to be important
+- Mohammed
+  - Arcmentation library
+  - Torch vision style, extendable
+  - PA
+  - Wants to replicate dream coder or neural abstract reasoner
+- Parapraxis
+  - Experimenting with LMs e.g. BART
+  - Accuracy declines non linearly with length of sequence compared
+  - Explored batch sizes, best batch size is 1
+  - used filtered dataset of samples that fit into 1024 characters, results in 290ish examples for training, 50ish for validation
+  - reaches eval accuracies between 14%-50% depending on split
+  - accuracy a bit cheated, because limits output to length of correct answer
+- Jammy
+  - Coded cellular automata on samples that are suitable
+  - Maps local neighborhood (3x3) to value in center, implement as convnet, recurrently applied, Gumbel softmax sampling
+  - Single step automata work well, but multiple steps harder
+  - Curriculum learning building up steps seems to help
+  - Regularization via L1
+
 ## arc meetup july 27
 
 - andreaskoepf
