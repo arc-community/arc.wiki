@@ -4,6 +4,12 @@
 
 ## Concepts Used
 
+* Referenceable objects and their values (e.g. ObjectValue[<|"Color" -> "Blue"|>, "Y"])
+
+* Not forming multi-color contiguous objects
+
+* Object movement
+
 ## Solution Approach
 
 * [danielb's solution](https://github.com/dbigham/ARC/blob/main/TaskNotes/1caeab9d/notes.md)
