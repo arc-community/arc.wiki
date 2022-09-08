@@ -33,4 +33,4 @@ I reclassify the task as "reshape objects where the source colour guides the res
 
 ## Solution Approach
 
-
+* [danielb's solution](https://github.com/dbigham/ARC/blob/main/TaskNotes/0ca9ddb6/notes.md)
