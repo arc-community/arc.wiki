@@ -6,7 +6,7 @@
 
 * Referenceable objects and their values (e.g. ObjectValue[<|"Color" -> "Blue"|>, "Y"])
 
-* Not forming multi-color contiguous objects
+* Not forming multi-color contiguous objects (example 2 output scene)
 
 * Object movement
 
