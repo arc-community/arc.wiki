@@ -22,5 +22,6 @@ Modify object colour
 
 Ordered colours (this is unusual!) + recognize colour order + bind the order to the size of the objects
 
-
 ## Solution Approach
+
+* [danielb's solution](https://github.com/dbigham/ARC/blob/main/TaskNotes/08ed6ac7/notes.md)
