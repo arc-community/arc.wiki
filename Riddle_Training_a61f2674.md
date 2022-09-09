@@ -4,4 +4,8 @@
 
 ## Concepts Used
 
+* Object property to denote it's "HeightRank". i.e. A HeightRank of 1 means that the object is the tallest object.
+
 ## Solution Approach
+
+* [danielb's solution](https://github.com/dbigham/ARC/blob/main/TaskNotes/a61f2674/notes.md)
