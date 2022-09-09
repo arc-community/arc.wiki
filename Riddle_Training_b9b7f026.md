@@ -4,4 +4,8 @@
 
 ## Concepts Used
 
+* Object property to denote how many hollow spaces it has. ("HollowCount")
+
 ## Solution Approach
+
+* [danielb's solution](https://github.com/dbigham/ARC/blob/main/TaskNotes/b9b7f026/notes.md)
