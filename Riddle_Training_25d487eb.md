@@ -4,6 +4,8 @@
 
 ## Concepts Used
 
+* Rotational normalization: Try normalizing objects to a canonical orientation before trying to generalize the mapping into rules.
+
 ## Solution Approach
 
 * [danielb's solution](https://github.com/dbigham/ARC/blob/main/TaskNotes/25d487eb/notes.md)
