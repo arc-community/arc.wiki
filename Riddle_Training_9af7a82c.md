@@ -4,6 +4,8 @@
 
 ## Concepts Used
 
+* Not forming multi-color contiguous objects
+
 ## Solution Approach
 
 * [danielb's solution](https://github.com/dbigham/ARC/blob/main/TaskNotes/9af7a82c/notes.md)
