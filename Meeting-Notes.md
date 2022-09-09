@@ -1,3 +1,62 @@
+## arc meetup Sep 07
+
+### Reports
+
+andreaskoepf: Vision transformer test on simple problems seems to work well; vision transformer probably won't work well for complex problems, but it's worth seeing what it can do. Presents all the boards at the same time, every board is 1 token, compress color ot 3 channels as RGB encoded.
+Weight sharing for each layer  
+Weights and biases, posted soon  
+Partially inspired by [Visual Prompting via Image Inpainting](https://arxiv.org/abs/2209.00647).  
+10 x 10 boards.
+
+Andreyx4k: Working on Julia (mostly) approach, implementing Julia version of original OCAML approach.  Transforming tasks with DreamCoder; more focused on DreamCoder than fleshing out transforms.  Talked to DreamCoder author Karen.  AK suggested approaching them about a paper.
+
+asteriskCat: Working through papers of [Ricardo Menezes Campello de Souza](https://www.researchgate.net/profile/Ricardo-Campello-De-Souza).  I intend to use this to construct finite field transformations for similarity and oracular metrics.
+```
+1971 - The Fast Fourier Transform in a FInite Field.pdf
+1998 - The Hartley Transform in a Finite Field.pdf
+1998 - Trigonometry in Finite Fields and a New Hartley Transform.pdf
+2000 - The Complex Finite Field Hartley Transform.pdf
+2001 - Hartley number theoretic transforms.pdf
+2001 - On Fast Finite Field Hartley Transform Algorithms.pdf
+2004 - The Discrete Cosine Transform over Prime Finite Fields.pdf
+2005 - Infinite Sequences, Series Convergence and the Discrete Time Fourier Transform over Finite Fields.pdf
+2010 - The finite field fractional Fourier transform.pdf
+2015 - Fast Finite Field Hartley Transforms Based on Hadamard Decomposition.pdf
+2015 - Fourier Codes and Hartley Codes.pdf
+2015 - Fourier Codes.pdf
+2015 - Introducing an Analysis in Finite Fields.pdf
+2015 - The Z Transform over Finite Fields.pdf
+```
+
+futureisold: Putting together ideas to discuss with group members.  Mapping between ARC and similar context of rate control for bit compression.  Original paper had 2 agents, this years paper avoids the 2 players, but it doesn't really correspond to ARC.  Goal is self-competition on boards that are matched.  Working on larger boards (30 x 30).  Basic idea is reward system on pixel that it changes, and hopefully learn rules and be invariant of color, hopefully at least 3 transformations.   Thinking of this as a game, at first we just randomly change a pixel.  The most challenging part is making the environment.  Hopeful that a depth of 3 with 200 examples, it should find rules like MuZero.  Will write for discussion.
+
+Jammy3147: Working on training a differentiable cellular automata (CA).  It's only training from existing examples.  It needs to figure out the rules implicitly.  For problems that need to run a lot of steps, it has difficulty learning.  Maybe algorithmic regularization would work better than functional regularization.  Using a neighborhood of 3 x 3.  If anyone has neurosymbolic methods or grokking experience, help would be appreciated.  It was recommended that spectral/bi-Lipschitz regularization be tried.  Described a sparse global problem and how it could be solved - discussion about approaches to solving.  It was suggested that it might do better somehow knowing about multiple boards, and if knowledge from other puzzles would help.
+
+futureisold suggested using an attention block such as the one they used in the stable diff: to get better global response [https://github.com/CompVis/stable-diffusion/blob/ce05de28194041e030ccfc70c635fe3707cdfc30/ldm/modules/diffusionmodules/model.py#L150](https://github.com/CompVis/stable-diffusion/blob/ce05de28194041e030ccfc70c635fe3707cdfc30/ldm/modules/diffusionmodules/model.py#L150 "https://github.com/CompVis/stable-diffusion/blob/ce05de28194041e030ccfc70c635fe3707cdfc30/ldm/modules/diffusionmodules/model.py#L150")
+
+Mohamed Osman:  Video-based model.  Spectral diffusion didn't work.  Intra-riddle learner - using video transformer, working towards metalearning.  Wants to try some other ideas using least amount of data and finding best regularization.  No autoregressive decoding yet, but may try this later.  Focusing on pure transformations.  Has board processor, and interframe (communication between boards) attention as inductive biases.  It seems video models are useful.  The board transformer is in the transformer.  Questioning whether an autoencoder (AE) is a good idea - it optimizes for compression, which may not generate useful latents, and the boards are different every time.  The representations might be something the AE can't represent.
+
+XMaster96:  Generated 20M synthetic puzzles of different depth.  Pretrained [MAGMA](https://arxiv.org/abs/2112.05253) models, multimodal, with the idea that it will already understand a lot about boards, languages, etc.  Can't give architectural specifics for commercial models, of course. 
+![[Pasted image 20220907100628.png]]
+Relatively poor performance at this time; after 2 pixels or so, issues stop token as a frequently occurring failure mode.
+
+AK: Most of these puzzles are no longer human solvable (use smear, etc.).  10 x 10 boards, constant size, constant token number, etc., trying to reduce complexity as much as possible, then will try increasing complexity until it fails and try to figure out how to patch.  Wants to try curriculum approach.
+
+XM: The MAGMA model should be at least as well as icecuber.  The MAGMA adapters are where all the information is stored, and are frozen, so wants to try unfreezing last 5-6 layers.  Code base is hard to work with.  Wants to train all parameters, unchaining trained model from language model.  Don't have compute for 10B parameters available very often.  Several issues with configuration in experiments uncovered.  Now feels a lot more data is needed; trying to stay below 1 epoch.  Estimated 200M riddles needed, trying to use their usual batch size.  Trained w [Pipeline Parallelism](https://arxiv.org/abs/2110.14895), which trains different pieces of the network on different GPUs (a PyTorch implementation is at https://pytorch.org/docs/stable/pipeline.html)
+![[Pasted image 20220907102613.png]]
+This is how the number of required examples were estimated; perhaps 20 days of compute time will be needed.
+
+0x000FF4: Asking about others working on similar approaches.  
+
+### Open discussion
+AK: Ideas on how to set up a proper experiment for seeing results of curriculum training.  Depth of 2 failed, fell back to a very restricted transform set.  Rigid data set, Rigid+color data set worked @ 97% accuracy, increasing the number of transform types and depth.
+
+XM: Adapters are now improving faster than luminaire space models.  Very early on training.
+
+(minuted by @asteriskCat)
+
+---
+
 ## arc meetup aug 3
 
 - andreaskoepf
