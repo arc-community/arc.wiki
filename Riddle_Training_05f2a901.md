@@ -25,3 +25,5 @@ I observe that objects can move both horizontally and vertically, which makes th
 * "above" "below", "to the left of", "to the right of"
 
 ## Solution Approach
+
+* [danielb's solution](https://github.com/dbigham/ARC/blob/main/TaskNotes/05f2a901/notes.md)
