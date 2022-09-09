@@ -4,4 +4,10 @@
 
 ## Concepts Used
 
+* Not forming multi-color contiguous objects
+
+* Replacing an object's shape, but keeping its color.
+
 ## Solution Approach
+
+* [danielb's solution](https://github.com/dbigham/ARC/blob/main/TaskNotes/e9afcf9a/notes.md)
