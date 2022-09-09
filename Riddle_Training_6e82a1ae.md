@@ -5,3 +5,5 @@
 ## Concepts Used
 
 ## Solution Approach
+
+* [danielb's solution](https://github.com/dbigham/ARC/blob/main/TaskNotes/6e82a1ae/notes.md)
