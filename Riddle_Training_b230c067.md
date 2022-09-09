@@ -4,4 +4,8 @@
 
 ## Concepts Used
 
+* Object property to denote how it ranks in terms of being the widest, second-widest, etc. ("Width.Rank")
+
 ## Solution Approach
+
+* [danielb's solution](https://github.com/dbigham/ARC/blob/main/TaskNotes/b230c067/notes.md)
