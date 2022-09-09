@@ -4,4 +4,8 @@
 
 ## Concepts Used
 
+* Z order
+
 ## Solution Approach
+
+* [danielb's solution](https://github.com/dbigham/ARC/blob/main/TaskNotes/178fcbfb-easier/notes.md)
