@@ -4,4 +4,8 @@
 
 ## Concepts Used
 
+* Mapping input objects to output objects, then removing empty space from the output scene.
+
 ## Solution Approach
+
+* [danielb's solution](https://github.com/dbigham/ARC/blob/main/TaskNotes/746b3537/notes.md)
