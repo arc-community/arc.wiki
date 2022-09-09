@@ -4,7 +4,7 @@
 
 ## Concepts Used
 
-* Referenceable objects and their values (e.g. ObjectValue[<|"Color" -> "Blue"|>, "Y"])
+* Referenceable objects and their values (e.g. `{"Object":{"Color": "Blue"}, "Property":"Y"}`)
 
 * Not forming multi-color contiguous objects (example 2 output scene)
 
