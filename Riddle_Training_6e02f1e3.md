@@ -4,7 +4,7 @@
 
 ## Concepts Used
 
-* Object property to denote how many colors an object has. ("ColorUseCount")
+* Object property to denote how many colors an object has. ("ColorCount")
 
 ## Solution Approach
 
