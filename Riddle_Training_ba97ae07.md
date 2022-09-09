@@ -4,4 +4,10 @@
 
 ## Concepts Used
 
+* Not forming multi-color contiguous objects
+
+* Z order
+
 ## Solution Approach
+
+* [danielb's solution](https://github.com/dbigham/ARC/blob/main/TaskNotes/ba97ae07/notes.md)
