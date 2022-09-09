@@ -4,4 +4,8 @@
 
 ## Concepts Used
 
+* Scaling
+
 ## Solution Approach
+
+* [danielb's solution](https://github.com/dbigham/ARC/blob/main/TaskNotes/c59eb873/notes.md)
