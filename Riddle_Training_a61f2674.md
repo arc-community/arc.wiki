@@ -4,7 +4,7 @@
 
 ## Concepts Used
 
-* Object property to denote it's "HeightRank". i.e. A HeightRank of 1 means that the object is the tallest object.
+* Object property to denote it's "Height.Rank". i.e. A Height.Rank of 1 means that the object is the tallest object.
 
 ## Solution Approach
 
