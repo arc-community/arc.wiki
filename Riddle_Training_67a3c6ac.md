@@ -4,4 +4,8 @@
 
 ## Concepts Used
 
+* Image flip
+
 ## Solution Approach
+
+* [danielb's solution](https://github.com/dbigham/ARC/blob/main/TaskNotes/67a3c6ac/notes.md)
