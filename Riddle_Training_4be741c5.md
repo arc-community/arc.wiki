@@ -4,11 +4,13 @@
 
 ## Concepts Used
 
-* Mapping input objects to output objects, then removing empty space from the output scene.
+* Not forming multi-color contiguous objects
 
 * Object property to denote how it ranks in terms of being left-most, second-left-most, etc. ("X.InverseRank)
 
 * Object property to denote how it ranks in terms of being top-most, second-top-most, etc. ("Y.InverseRank)
+
+* Mapping input objects to output objects, then removing empty space from the output scene.
 
 ## Solution Approach
 
