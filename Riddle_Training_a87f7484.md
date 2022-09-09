@@ -6,8 +6,6 @@
 
 * Not forming multi-color contiguous objects
 
-* Object property to denote how it ranks in terms of the number of non-background-color pixels it has. ("FilledArea.Rank")
-
 * Mapping input objects to output objects, then removing empty space from the output scene.
 
 ## Solution Approach
