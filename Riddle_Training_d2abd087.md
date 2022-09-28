@@ -4,4 +4,8 @@
 
 ## Concepts Used
 
+- Property: FilledArea: Number of an object's pixels that differ from the background color.
+
 ## Solution Approach
+
+* [danielb's solution](https://github.com/dbigham/ARC/blob/main/TaskNotes/d2abd087/notes.md)
