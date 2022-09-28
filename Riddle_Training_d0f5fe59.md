@@ -14,7 +14,6 @@
 
 * I classify this task as a combination of "count objects" and "make a pattern"
 
-
 ## Concepts Used
 
 * Count objects, even if they are big or connected by the edge
@@ -25,4 +24,4 @@
 
 * "what counts as an object" could have settings in terms of "how are the pixels connected" "how is it surrounded by the background" "what counts as boundary" "what counts as separator"
 
-
+* [danielb's solution](https://github.com/dbigham/ARC/blob/main/TaskNotes/d0f5fe59/notes.md)
