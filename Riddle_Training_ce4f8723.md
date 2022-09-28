@@ -45,4 +45,4 @@
 
 * Attempt simple size-preserving ops on the objects and see if any result is present in the source or destination
 
-
+* [danielb's solution](https://github.com/dbigham/ARC/blob/main/TaskNotes/ce4f8723/notes.md)
