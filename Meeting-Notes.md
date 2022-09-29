@@ -1,3 +1,52 @@
+## arc meetup Sep 28
+
+(minuted by @asteriskCat)
+
+ZickZack: Looking into fuzzy logic.  It's mostly about parsing.  Transformations can be weakened.  Fuzzy logic operates differently from a Bayesian system.  BS has regions where things are thought to be relevant, and you can move search to other places.  Fuzzy logic builds hard constraints to limit.  The algos work very differently BS,  fuzzy works better for control.
+
+parapraxis: Transformers are consistently solving some types problems.  Illustrated in stream some examples.  Some discussion of loss functions.  Noise augmentation, any example can also be used as a test, etc.
+
+Jammy: Trying to train models w infinite data.
+
+gabbo: New.  1 year ago tried to reproduce neural reasoning paper, not much success.  Some discussion of paper, importance of autoencoder.
+
+asteriskCat: 
+- Looking at fuzzed-up testing grammar generation as form of compression.  Generation of grammar, some research I've been doing into using fuzzified **testing** as a generator. [The Fuzzing Book]([https://www.fuzzingbook.org/](https://www.fuzzingbook.org/ "https://www.fuzzingbook.org/")) where such grammars are used to generate valid tests, also [uds-se/fuzzingbook: Project page for "The Fuzzing Book"]([https://github.com/uds-se/fuzzingbook](https://github.com/uds-se/fuzzingbook "https://github.com/uds-se/fuzzingbook")). They show how to use fuzzing from grammars to generate valid tests, and how to add constraints (such as ports must be in a certain numerical range) for those things a grammar cannot generate.
+
+- Number-wall representations of sequences - this approach uses the number-wall, essentially a very efficient way of computing multiple determinants by reusing the determinant components.  It will generate any linearly iterated sequence, including Fibonacci, modulo, polynomial, and rational.  If the initial elements of the sequence are integers, I think we always wind up with integers as well, both in the tableau and in the output sequence.  https://www.youtube.com/watch?v=NO1_-qptr6c
+
+- Sparse matrix representations for boards as compression.  Assume most common tile is "0" (and store color translation), then store other data as sparse matrix using common scipy etc. utilities (block sparse row matrix)
+
+- Collective tilings as compression https://arxiv.org/pdf/1902.02861.pdf  Compression/tilings/2019 - Discovering Descriptive Tile Trees.pdf (1D only)
+
+- Better loss functions - cross-entropy on a per-pixel basis is not ideal - can't give information when output is close but not matching.  Wasserstein/Sinkhorn and others (sum of k peaks of cross-correlation with a discount factor $\delta^k$ (which implies data are Gaussianized for accuracy, Costanza (absolute value) version of the same, etc.)
+
+- Representation of geometry of boards by sequences
+It seems a reasonable representation is as follows:
+1. Board x dimension
+2. Board y dimension
+3. Sequence of data, scanned per some fixed protocol (raster (toroid), snake, space-filling, etc.)
+4. If there are too many characters in the sequence for the board space, truncate
+5. If there are too few characters in the sequence for the board space, repeat the last cell contents.
+These last two rules fix the problem found in many generative systems where it is possible to generate bad data.  Note that having x, y and length(seq) is only _slightly_ redundant, but allows fixing bad generated sequences, and getting a score for them that yields feedback for weight updates or other learning.
+
+Notice that we probably want the board size and sequences generated differently, since the board alphabet is very much smaller (10) than the maximum board size (90).
+
+- Geometry-aware transformers
+
+Andreyz4k: DreamCoder work.  AK: Does DC have a mechanism that prunes out junk to make a more efficient transformation set?  A4k: There is a complexity penalty.  AK: How do you seed such a system?  A4k:  On each epoch, you solve several puzzles, then you try to solve the entire corpus of task.  There is a timeout on puzzles (20 sec or so).
+
+andreaskoepf: [UViM](https://arxiv.org/abs/2205.10337) - inspired approach using oracle and guide code.  Description of approach using whiteboard illustrations. 
+1) a model used to learn a codebook representation of a transformation from riddle examples 
+2) a model that given an input and a codebook representation gives you the correct output corresponding to that transformation 
+3) a model that is able to chain codebook representations in order to produce more complex compositions of transformations (this is essentially a search model over compositions of transformations but in the space of codebooks).
+Matteo: Could do UVIM training using Kaggle transformation tags.  ViT completely generalized to the task of "copy symbol, and color according to the small square."
+
+0x000FF4: Working on automata.  Now working on approximations on sphere. (reading the book: Approximations of Harmonic functions on spheres and balls)
+
+
+---
+
 ## arc meetup Sep 07
 
 ### Reports
@@ -54,6 +103,30 @@ AK: Ideas on how to set up a proper experiment for seeing results of curriculum 
 XM: Adapters are now improving faster than luminaire space models.  Very early on training.
 
 (minuted by @asteriskCat)
+--- 
+## arc meetup aug 31
+
+parapraxis: more experiments, progress with BART, has ready system to submit to kaggle to test on private test set, tested with BART-large and BART-base. Tried several things to get correct sequence length, e.g. predicting grid size. discovered long T5 model, allows longer sequence input up to 16k tokens input with relative pos embeddings, local and global attention, tried different combinations of models - large model ~800M params (comparable to BART-large), long T5 results better than BART, per token accuracy BART: 35%, long T5: 58%, presents his result table, 
+using trained model output as additional input to newly trained model -> new model 	augmentation.
+training code for long-t5 works with many other models from huggingface. maybe try next: auto-regressice model that combines answers of early models, basically a form of error-corrections.
+
+Mohamed Osman: began implementation of a hypernet model for some experiment. lipschitz regularization method looked promising. goal: learn tranformation instead of memorization. Spectral regularization -> NAR paper read again: meta-learner produces instructions + transformer does single board transformation. Tried to implement the tranformer model of the NAR paper. Plan to read DNC paper. working further on a NAR. "Weight updates in the eval loop are an important part"
+
+dmiles/logicmoo: plans to create a video of the workflow in his proglog approach
+
+asteriskCat: looking to transfer entropy, reed-slaomon coding seems interesting, looking at similarity of input-ouptut boards, based on seen transformations in the training-examples.
+
+Andreyz4k: has ~2Y experience on ARC. Replicating how a human solves the tasks. bi-directional program search with some pattern matching. Not want to write DLS functions by hand, therefore looking and extending of dream-coder, rewriting it in Julia. Improving heuristics for search in DreamCoder. Expert on DreamCoder.
+
+0x000ff4: Ran into a problem with auto-encoder function discrimination.
+
+pa: read a lot about spectral regularization (harder form of weight decay), mem aspect might be less important (intuition from reading other papers like the differential neural computer paper). NAR paper lacks ablation experiemnts: e.g. how good would it work without memory, without spectral regularization, etc. NAR has many moving parts. Idea: Start smaller and build model from the model.
+Together with Avelina: BERT is now done in TF, now training, testing this week.
+Added to arc-mentation: Noise augmentations, still needs to be merged.
+Proposes merging arc-mentation into arc (not to use a sub-repo).
+May work on other riddles.
+
+Yannic: Working on high-level DSL.
 
 ---
 
