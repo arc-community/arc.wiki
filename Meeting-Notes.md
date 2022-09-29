@@ -44,6 +44,18 @@ Matteo: Could do UVIM training using Kaggle transformation tags.  ViT completely
 
 0x000FF4: Working on automata.  Now working on approximations on sphere. (reading the book: Approximations of Harmonic functions on spheres and balls)
 
+---
+## arc meetup Sep 21
+
+- andreaskoepf: wrote variation-generators for two riddles from the public ARC evaluation set (code in prototyping/riddle_script in arc-research repo), conducted ViT "inpainting" experiments: ViT can solve unseen variants of e_009d5c81 after training on ~1k examples when the model was pretrained on a synthetic ridig-plus dataset.
+- Andreyz4k: last two weeks working on his DreamCoder extensions, reported a about the approach he took ~1y ago with a manual DSL
+- asteriskCat: Reviewed image saccade entropy measures, Found subseq sequence estimators - public repos for GPT and subseq (wavelets + Barrow Wheeler transform compression) are available. 
+- futureisold: conceptional work, planning a RL approach, wants to create an openai gym env for ARC e.g. with actions to select and set pixels ... reward might be based on correct pixels, maybe MuZero as model for agent; suggested to add existing notebooks (e.g. the analysis done by pa) to the arc-research repo in a new folder, he will take care of this.
+- Mohamed Osman: worked on solving a simple 3x3 rotation riddle with only two training examples by fine-tinune a model with batch-size 1 with augmentations, contrastive loss (to prevent memorization of outputs), high spectral-norm (was helpful) and several tricks; now trys to solve the e_009d5c81 riddle also with very few training examples; explained reversible test-time augmentation
+- pa: thought about riddle generators: suggests creating basic riddles as demonstrations for the priors described by Chollet, that would be more feasible than creating variation-generators for all ARC riddles, e.g. teach basic concepts to models (e.g. couting).
+- jammy3417: worked on a variation generator for the "connected compartments dungon" to see how long it takes to write a generator for a complex riddle, will probably continue with simpler riddles
+- parapraxis: (showed pa's data ARC analysis notebook), trained a discrimiator to classify synthetic vs original riddles, allows to rank/classify synthetic riddles, he selected ~400 more human-like from the synthetic set, removed copy-augmentation out of his training-dataset, his current best model solves 5 items from the held-out test-set: can do color and object-counting, seems to get basic concepts in multiple other riddles but fails to fully solve them, currently using LongT5 (base model ~200M params) (good: can ingest all of the items, no filtering on size required), also tried LongFormer (~240M params) e.g. for the synth/real discriminator.
+- XMaster96: trained variant of Magma without adapters from random init on large synthetic data-set: solves 23 training, 5 test riddles exactly, some model overview: grids->image, CNN image encoder, 144 token-embeddings -> fed to GTP-2 language model -> decode output autoregressively; next week: training improved model (bi-directional embedding on "tokens" coming from model, different tokenizer, bug fixed)
 
 ---
 
