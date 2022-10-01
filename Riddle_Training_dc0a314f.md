@@ -4,4 +4,8 @@
 
 ## Concepts Used
 
+* The output being an imputed rectangle from within the input scene, where symmetry is used to predict the expected values of corrupted pixels.
+
 ## Solution Approach
+
+* [danielb's solution](https://github.com/dbigham/ARC/blob/main/TaskNotes/dc0a314f/notes.md)
