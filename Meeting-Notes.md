@@ -1,3 +1,51 @@
+## arc meetup Oct 05
+
+(minuted by @asteriskCat)
+
+andreaskoepf: Working hard for 1 month trying to complete project - memetic search plus gradient.
+Memetic - random sample, gradient, cross/mutate, neural network as proxy for transforms so it's differentiable.  Hold network constant after training.  Looking for team members.
+
+Andreyz4k: Some progress, but nothing to report right now.
+
+asteriskCat: 
+Looked at implementations of optimal transport loss function metrics
+Wasserstein, Sinkhorn, Monge-Kantorovich, etc., are related optimal transport loss functions that give a smooth gradient even if the proposed image from the ARC solver is close, but offset so nothing lines up.
+WGAN uses some tricks to avoid directly computing optimal transport, and so is unusable for our purposes.
+![[Wasserstein distance v Jenson-Shannon.png]]
+The [Geometric Loss functions between sampled measures, images and volumes — GeomLoss](http://www.kernel-operations.io/geomloss/index.html#) package has several different types of appropriate losses, and demos of using them for various purposes, including comparing the distance between color photos.  Because of our "color is a 1-hot attribute" property, there will have to be a little tweaking, but shouldn't be bad - I think it might amount to breaking the algorithm into pieces, running the parts of the algorithm once for each color used, then assembling the pieces for all color combinations if I can find a kernel or dynamic programming solution.  If push comes to shove, the color image distances could be used "as is," but wouldn't give accurate results if the color palettes were off between the proposed solution and the target.  GeomLoss is designed to be used with the PyTorch framework.
+
+futureisold: Working on gym.  Endeavoring to use unique combinations based on group arguments to minimize training time.  Discussion of example solutions vs riddle solutions.  One board at a time uses less memory, but there are instances where multiple examples are needed to resolve ambiguities.  Memory riddles require all the boards, too.  This is a good place to start.
+
+jammy3417: Implemented an infinite data generator and made it available.  Interested in handling OOD using method of  OBJECT-CENTRIC COMPOSITIONAL IMAGINATION FOR VISUAL ABSTRACT REASONING [https://openreview.net/forum?id=rCzfIruU5x5](https://openreview.net/forum?id=rCzfIruU5x5 "https://openreview.net/forum?id=rCzfIruU5x5") to improve generalization.
+
+parapraxis:  Working with theory that if system is trained on simple tasks, a language model (here, longT5 on custom riddle generator) will generalize on tasks that need to compose them.  Experiments showed this wasn't completely true, although there was some evidence of compositional generalization.  A mix of simple and composed tasks looks best.  Discussion w AK re: equivariance for object detection.
+
+XMaster96: Issues with getting old checkpoints giving the same good results as earlier.
+
+Mohamed Osman: Continuing working on his method after vacation, including the "new riddle" of 20220921.
+
+Yannic Kilcher: Implemented a DSL, ZickZack approved.  Hierarchical scene decomposition into typed objects (in the scene composition sense, but also classes) with properties.   Typed transforms are classes and also have properties.  DSL is hierarchical.  Once object properties are defined, the object can be rendered.  Can also yield a fitness score, and will need to parse.  Priors (e.g., gravity) will have properties as well (e.g., gravity direction).  Parsing consists of broadcasting a request to all modules that could potentially recognize pieces of object.  Implemented very simple DSL of lines and translations, parsing with heuristics.  Combinatorics are limited by requirements for type matching - any renderable object can be translated.
+
+Discussion of reversible functions (which have limitations, such as noise is not reversible - you can't determine where removed noise was once it's removed).
+
+Discussion of how to resolve ambiguities - fit score and Occam's razor.  AK: randomly select 20 or so riddles, construct graphs for representing them.  YK: This is the next step I intend to do.  AK: "Waterfall" models - look at them as an instance for a relatively complicated graph.  YK: It may not be able to solve a lot of problems, but it should generate good riddles, more human aligned.  It should work at an object level rather than pixel level.  AK: It's important that the riddles contain enough information to solve it.  aC: That's about the same as solving ARC challenge.  MO:  You need to be able to incorporate priors.  The rotation problem with 2 examples almost worked, but didn't have enough information w/o priors to solve.  YK:  That's what the current year problem is - how to inject arbitrary priors into systems.  AK:  Your line looks ambiguous.  YK:  It's definitely ambiguous, but the pixel level complexity is high.  Ambiguity is resolved by fit and complexity scores.  More elements, width or depth is more complex.  Will use heuristics a lot of the time.  aC: Are you thinking like microservices or some similar dispatching?  YK: Exactly, some parsing will be complex.  "Can anything in this scene give me a direction for gravity?"  If you can't find a property, the system defers to another round until someone can fill it in.
+
+YK: Scene composition has to work while still looking like the same graph.  AK: What about 2 objects v 1 object?  YK: There would be 2 graphs, but would they would be similar.  It constructs objects with defined properties, but some of those properties might be graphs.
+
+Generating a graph from the input board, and then looking at similarities between the graphs and subgraphs, should give you clues as to what you need to pay attention to.  Similarly the output.  Self-similarity (find all the stars) is also something that should be extracted as well.  Once one graph is parsed, look for similar things in the other boards.
+
+The parsing should be unique, but the chunking of pieces of graphs is not.
+
+gabbo: Has anyone tried metalearning?
+
+MO: Metalearning has been discussed many times, it's a good, if not exact, fit.
+
+gabbo: AK, you talked about splitting into groups.
+
+AK: Described memetic system sketch w onenote.  The magic is that gradient can be used for search.
+
+Open discussion.
+
 ## arc meetup Sep 28
 
 (minuted by @asteriskCat)
